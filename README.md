@@ -2,18 +2,24 @@
 
 Applied Statistics undergraduate at **Guangdong University of Technology** and **The University of Queensland**.
 
-## Research interests
+## Research
 
-- Trustworthy medical multimodal reasoning
-- Medical visual question answering
-- Risk-controlled selective prediction and evidence acquisition
-- Reliable machine learning for clinical decision support
+- **Medical multimodal AI** — ongoing research collaboration with Zhenyi Wang at SUSTech, focused on evidence-grounded multimodal reasoning, medical visual question answering, and reliable selective decision-making. Code and results will be released when appropriate.
+- **Consumer-facing AI recommendation** — research collaboration with Ruize Gao at BIMSA, focused on ranking models, exposure bias, and unbiased evaluation with public recommendation benchmarks.
+- **Causal inference and identifiability** — research collaboration with Xinwei Sun at Fudan University, focused on causal identification, representation learning, and sensitivity analysis.
+- **LLM4CO evaluation audit** — research at DMIR Lab, Guangdong University of Technology, led by Boyan Xu. I study how scoring rules, semantic equivalence, and benchmark construction affect conclusions in LLM-for-combinatorial-optimization evaluation.
 
-## Selected research projects
+## Selected projects
 
-- **Risk-calibrated selective evidence acquisition for medical VQA** — ongoing research on when a multimodal system should answer, acquire additional evidence, or defer under constrained risk, cost, and access budgets.
-- **LLM4CO evaluation audit** — evaluating how scoring-rule and semantic-equivalence choices affect optimization-modeling conclusions.
-- **Unbiased recommendation evaluation** — comparing ranking models under realistic exposure mechanisms.
+- [**Financial Information Monitoring Platform**](https://github.com/rexzhangrui-glitch/financial-terminal) — multi-source news ingestion, filtering, ranking, search, and deployment.
+- **Drug Demand Interval Forecasting** — LSTM and MC Dropout for point and interval forecasts, with error and interval-coverage analysis.
+- **Medical Information Structuring System** — Challenge Cup project connecting clinical text extraction with downstream statistical analysis.
+- **WorldQuant BRAIN Alpha Research** — factor construction, backtesting, stability checks, and single-factor analysis.
+
+## Industry experience
+
+- **BeiGene** — market analytics intern working on product performance, competitor, and regional analyses.
+- **Nansha Investment Consulting** — fund formation project intern supporting document verification and cross-team coordination.
 
 ## Contact
 
