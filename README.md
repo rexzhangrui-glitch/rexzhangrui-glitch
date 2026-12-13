@@ -7,13 +7,14 @@ Applied Statistics undergraduate at **Guangdong University of Technology** and *
 - **Medical multimodal AI** — ongoing research collaboration with Zhenyi Wang at SUSTech, focused on evidence-grounded multimodal reasoning, medical visual question answering, and reliable selective decision-making. Code and results will be released when appropriate.
 - **Consumer-facing AI recommendation** — research collaboration with Ruize Gao at BIMSA, focused on ranking models, exposure bias, and unbiased evaluation with public recommendation benchmarks.
 - **Causal inference and identifiability** — research collaboration with Xinwei Sun at Fudan University, focused on causal identification, representation learning, and sensitivity analysis.
-- **LLM4CO evaluation audit** — research at DMIR Lab, Guangdong University of Technology, led by Boyan Xu. I study how scoring rules, semantic equivalence, and benchmark construction affect conclusions in LLM-for-combinatorial-optimization evaluation.
+- [**LLM4CO evaluation audit**](https://github.com/rexzhangrui-glitch/llm-error-propagation-causal) — research at DMIR Lab, Guangdong University of Technology, led by Boyan Xu. The public project studies scoring-rule, semantic-equivalence, and benchmark-construction sensitivity in LLM-for-combinatorial-optimization evaluation.
 
 ## Selected projects
 
 - [**Financial Information Monitoring Platform**](https://github.com/rexzhangrui-glitch/financial-terminal) — multi-source news ingestion, filtering, ranking, search, and deployment.
+- [**LLM Structuring-Error Series**](https://github.com/rexzhangrui-glitch/llm-error-series) — six reproducible studies connecting text extraction errors with downstream statistical and causal inference.
 - **Drug Demand Interval Forecasting** — LSTM and MC Dropout for point and interval forecasts, with error and interval-coverage analysis.
-- **Medical Information Structuring System** — Challenge Cup project connecting clinical text extraction with downstream statistical analysis.
+- [**Medical Information Structuring System**](https://data-usage-consent.nocode.host) — Challenge Cup project and interactive prototype connecting clinical text extraction with downstream analysis.
 - **WorldQuant BRAIN Alpha Research** — factor construction, backtesting, stability checks, and single-factor analysis.
 
 ## Industry experience
